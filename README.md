@@ -99,7 +99,7 @@ Climate-Trend-Analyzer/
 
 1️⃣ Clone Repository
 
-git clone https://github.com/yourusername/climate-trend-analyzer.git
+git clone https://github.com/palsreya785-ops/climate-trend-analyzer.git
 cd climate-trend-analyzer
 
 ---
